@@ -1,0 +1,6 @@
+Body{
+  display: grid; 
+  place-items: center; 
+  height: 100vh;
+  background-color: rgb(195, 195, 193);
+}
